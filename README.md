@@ -1,8 +1,8 @@
 # NEON HARBOR: 40 Hidden Differences — Spot Them All Before the Lanterns Die!
 
 [![make.fun competition](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/competitions/best-spot-the-difference-game-20261216-0400)
-[![make.fun rank](https://make.fun/badge/rank/Freshaaaa/spot1216.svg)](https://make.fun/competitions/best-spot-the-difference-game-20261216-0400)
-[![make.fun reward](https://make.fun/badge/reward/Freshaaaa/spot1216.svg)](https://make.fun/competitions/best-spot-the-difference-game-20261216-0400)
+[![make.fun rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/Freshaaaa/spot1216/rank.svg)](https://make.fun/competitions/best-spot-the-difference-game-20261216-0400)
+[![make.fun reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/Freshaaaa/spot1216/reward.svg)](https://make.fun/competitions/best-spot-the-difference-game-20261216-0400)
 
 Competition: https://make.fun/competitions/best-spot-the-difference-game-20261216-0400
 
